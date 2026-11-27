@@ -1,0 +1,146 @@
+:root {
+    --burgundy: #781d35;
+    --burgundy-dark: #571224;
+    --burgundy-soft: #fdf2f6;
+    --burgundy-tint: #f9eaee;
+    --burgundy-border: #edd0da;
+    --text-main: #1f2937;
+    --text-muted-custom: #6b7280;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: #f8f5f6;
+    color: var(--text-main);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* Topbar / Navbar Frontend */
+
+.topbar-portal {
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--burgundy-border);
+    box-shadow: 0 2px 12px rgba(120, 29, 53, 0.05);
+}
+
+.brand-mark {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--burgundy) 0%, var(--burgundy-dark) 100%);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+.nav-portal .nav-link {
+    color: #4b5563;
+    font-weight: 500;
+    border-radius: 8px;
+    padding: 0.45rem 0.85rem;
+    transition: all 0.2s ease;
+}
+
+.nav-portal .nav-link:hover,
+.nav-portal .nav-link.active {
+    color: var(--burgundy);
+    background-color: var(--burgundy-tint);
+    font-weight: 600;
+}
+
+
+/* Hero / Banner Halaman Depan */
+
+.hero-portal {
+    background: linear-gradient(120deg, var(--burgundy) 0%, var(--burgundy-dark) 100%);
+    color: #ffffff;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-badge {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.hero-stat-card {
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 14px;
+    backdrop-filter: blur(6px);
+}
+
+
+/* Tombol Burgundy */
+
+.btn-burgundy {
+    background-color: var(--burgundy);
+    border-color: var(--burgundy);
+    color: #ffffff;
+}
+
+.btn-burgundy:hover,
+.btn-burgundy:focus {
+    background-color: var(--burgundy-dark);
+    border-color: var(--burgundy-dark);
+    color: #ffffff;
+}
+
+.btn-outline-burgundy {
+    border-color: var(--burgundy);
+    color: var(--burgundy);
+}
+
+.btn-outline-burgundy:hover,
+.btn-outline-burgundy:focus {
+    background-color: var(--burgundy);
+    border-color: var(--burgundy);
+    color: #ffffff;
+}
+
+
+/* Card & Tabel */
+
+.surface-card {
+    background-color: #ffffff;
+    border: 1px solid #efe3e7;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(120, 29, 53, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.surface-card:hover {
+    box-shadow: 0 10px 26px rgba(120, 29, 53, 0.08);
+}
+
+.badge-burgundy-soft {
+    background-color: var(--burgundy-tint);
+    color: var(--burgundy);
+}
+
+.table-burgundy-head {
+    background-color: var(--burgundy-tint);
+    color: var(--burgundy);
+}
+
+.table-burgundy-head th {
+    font-weight: 700;
+    font-size: 0.78rem;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    border-bottom-color: var(--burgundy-border);
+}
+
+
+/* Footer Frontend */
+
+.footer-portal {
+    background-color: #ffffff;
+    border-top: 1px solid var(--burgundy-border);
+}
