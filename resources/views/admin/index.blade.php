@@ -11,12 +11,12 @@
         {{-- Sidebar --}}
         @include('admin.components.sidebar')
 
-        <div class="grow d-flex flex-column min-w-0 overflow-x-hidden">
+        <div class="flex-grow-1 d-flex flex-column min-w-0 overflow-x-hidden">
             {{-- Navbar --}}
             @include('admin.components.navbar')
 
             {{-- Konten Utama --}}
-            <main class="container-fluid py-4 px-4 grow">
+            <main class="container-fluid py-4 px-4 flex-grow-1">
                 @include('admin.components.alert')
                 @yield('content')
             </main>
